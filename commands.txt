@@ -1,0 +1,12 @@
+git --version
+git config
+git config --global user.name
+git config --global user.email
+git status
+git init
+git add .
+git commit -m " message "
+git log
+git branch -m main
+git remote add origin
+git push -u origin main
